@@ -82,7 +82,7 @@ Where `username`, `lastname`, `firstname`, `email` and `birthdate` are informati
 #### Missing parameter error
 
 __Status :__ 400  
-__Body :__ `{"message": "missing.<parameter>"}` where `<parameter>` can either be `username`, `password`, `password_confirmation` or `email`
+__Body :__ `{"message": "missing.<parameter>"}` where `<parameter>` can either be `username`, `password`,  `password_confirmation` or `email`  
 __Meaning :__ You have not given a mandatory parameter. See the parameters section for more details about the mandatory parameters.
 
 ### Unprocessable entity (422) errors
