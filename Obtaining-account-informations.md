@@ -27,6 +27,8 @@ Where `username`, `lastname`, `firstname`, `email` and `birthdate` are correspon
 
 ### Not Found (404) errors
 
+#### Account ID not found
+
 __Status :__ 404  
 __Body :__ `{"message": "account_not_found"}`  
 __Meaning :__ You provided a unique identifier as route parameter that does not belong to any account in the database.  
