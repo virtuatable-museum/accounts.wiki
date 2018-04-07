@@ -122,3 +122,5 @@ __Status :__ 422
 __Body :__ `{"message": "account.username.too_short"}`  
 __Meaning :__ You gave a username chorter than 6 characters.  
 __Solution :__ Provide a longer username in the dedicated field.
+
+#### Username not given
